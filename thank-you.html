@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="شكراً لثقتك بمنتج سكينة. تم استلام طلبك بنجاح وسيتم تجهيزه من مكة المكرمة." />
+  <title>شكراً لك | سكينة</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            tajawal: ['Tajawal', 'sans-serif']
+          },
+          colors: {
+            forest: '#1a4731',
+            gold: '#c5a059',
+            cream: '#fbf6ea',
+            ink: '#102016'
+          },
+          boxShadow: {
+            gold: '0 24px 90px rgba(197, 160, 89, 0.28)',
+            glass: '0 28px 90px rgba(5, 20, 12, 0.32)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --forest: #1a4731;
+      --forest-dark: #06140d;
+      --gold: #c5a059;
+      --gold-light: #f2d892;
+      --cream: #fbf6ea;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Tajawal", sans-serif;
+      color: var(--cream);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(197, 160, 89, 0.28), transparent 27rem),
+        radial-gradient(circle at 82% 12%, rgba(255, 255, 255, 0.12), transparent 20rem),
+        linear-gradient(135deg, var(--forest-dark) 0%, #0f2b1d 42%, var(--forest) 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -35%;
+      z-index: -2;
+      background:
+        conic-gradient(from 120deg at 50% 50%, rgba(197, 160, 89, 0.16), rgba(26, 71, 49, 0.16), rgba(255, 255, 255, 0.08), rgba(197, 160, 89, 0.16));
+      filter: blur(80px);
+      animation: ambientShift 16s ease-in-out infinite alternate;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(30deg, rgba(255, 255, 255, 0.035) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.035) 87.5%, rgba(255, 255, 255, 0.035)),
+        linear-gradient(150deg, rgba(255, 255, 255, 0.035) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.035) 87.5%, rgba(255, 255, 255, 0.035));
+      background-size: 92px 154px;
+      opacity: 0.28;
+      mask-image: radial-gradient(circle at center, black 0%, transparent 78%);
+    }
+
+    .thank-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.055));
+      border: 1px solid rgba(242, 216, 146, 0.34);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+    }
+
+    .gold-text {
+      background: linear-gradient(135deg, #fff7cf 0%, var(--gold-light) 35%, var(--gold) 72%, #9c7733 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .gold-button {
+      background: linear-gradient(135deg, #f4d988 0%, var(--gold) 48%, #a78036 100%);
+      color: #122017;
+      box-shadow: 0 20px 55px rgba(197, 160, 89, 0.34);
+    }
+
+    .gold-button:hover {
+      box-shadow: 0 26px 70px rgba(197, 160, 89, 0.46);
+    }
+
+    .checkmark-ring {
+      background:
+        radial-gradient(circle at 35% 22%, rgba(255, 255, 255, 0.82), transparent 24%),
+        linear-gradient(135deg, #f7df99 0%, var(--gold) 48%, #8c692d 100%);
+      box-shadow:
+        0 0 0 12px rgba(197, 160, 89, 0.11),
+        0 24px 70px rgba(197, 160, 89, 0.36);
+      animation: successPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes ambientShift {
+      0% {
+        transform: translate3d(-2%, -1%, 0) rotate(0deg) scale(1);
+      }
+
+      100% {
+        transform: translate3d(2%, 1%, 0) rotate(12deg) scale(1.08);
+      }
+    }
+
+    @keyframes successPulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.035);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 1ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-tajawal antialiased">
+  <main class="flex min-h-screen items-center justify-center px-5 py-10 sm:px-8 lg:px-10">
+    <section class="thank-card w-full max-w-3xl rounded-[2rem] p-6 text-center shadow-glass sm:p-10 lg:p-12">
+      <div class="mx-auto grid h-24 w-24 place-items-center rounded-full checkmark-ring sm:h-28 sm:w-28" aria-hidden="true">
+        <svg class="h-12 w-12 text-[#132218] sm:h-14 sm:w-14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 6 9 17l-5-5" />
+        </svg>
+      </div>
+
+      <div class="mt-8">
+        <p class="text-sm font-black tracking-[0.16em] text-gold/90">SAKKINA</p>
+        <h1 class="mt-4 text-3xl font-black leading-[1.35] text-white sm:text-5xl">
+          شكراً لثقتك.. تم استلام طلبك بنجاح!
+        </h1>
+      </div>
+
+      <div class="mx-auto mt-8 grid max-w-2xl gap-3 rounded-3xl border border-gold/25 bg-white/10 p-4 text-right shadow-gold sm:p-6">
+        <div class="flex items-center justify-between gap-4 rounded-2xl bg-white/10 px-4 py-3">
+          <span class="text-sm font-bold text-white/70 sm:text-base">رقم الطلب</span>
+          <span id="order-id-display" class="text-lg font-black text-gold sm:text-xl">#1001</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 rounded-2xl bg-white/10 px-4 py-3">
+          <span class="text-sm font-bold text-white/70 sm:text-base">المنتج</span>
+          <span id="product-display" class="text-lg font-black text-white sm:text-xl">سكينة</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 rounded-2xl bg-white/10 px-4 py-3">
+          <span class="text-sm font-bold text-white/70 sm:text-base">الإجمالي</span>
+          <span id="total-display" class="text-lg font-black text-gold sm:text-xl">[السعر]</span>
+        </div>
+      </div>
+
+      <div class="mx-auto mt-8 max-w-2xl space-y-4 text-lg font-bold leading-9 text-white/84 sm:text-xl">
+        <p>
+          فريق شركة الريشة الحديثة المحدودة يعمل الآن على تجهيز طلبك بكل حب من مكة المكرمة.
+        </p>
+        <p class="rounded-3xl border border-gold/20 bg-[#1a4731]/35 px-5 py-4 text-base leading-8 text-cream sm:text-lg">
+          سيتم شحن طلبك خلال 24-48 ساعة، وسنرسل لك رقم التتبع عبر الواتساب.
+        </p>
+      </div>
+
+      <a href="https://wa.me/966503015455" target="_blank" rel="noopener" class="gold-button mt-9 inline-flex min-h-14 w-full items-center justify-center rounded-full px-7 text-base font-black transition duration-300 hover:-translate-y-1 active:scale-[0.98] sm:w-auto sm:min-w-72">
+        متابعة الطلب عبر الواتساب
+      </a>
+
+      <footer class="mt-10 border-t border-white/10 pt-6 text-sm font-bold leading-7 text-white/58">
+        جميع الحقوق محفوظة لشركة الريشة الحديثة المحدودة © 2026
+      </footer>
+    </section>
+  </main>
+  <script>
+    var params = new URLSearchParams(window.location.search);
+
+    function firstAvailableParam(names) {
+      for (var index = 0; index < names.length; index += 1) {
+        var value = params.get(names[index]);
+
+        if (value) return value;
+      }
+
+      return '';
+    }
+
+    var transactionId = firstAvailableParam([
+      'tap_id',
+      'transaction_id',
+      'payment_id',
+      'invoice_id',
+      'id',
+      'order_id'
+    ]);
+    var productName = params.get('product') || 'سكينة';
+    var totalAmount = params.get('total') || params.get('amount') || '';
+
+    if (transactionId) {
+      document.getElementById('order-id-display').textContent = transactionId.charAt(0) === '#'
+        ? transactionId
+        : '#' + transactionId;
+    }
+
+    if (productName) {
+      document.getElementById('product-display').textContent = productName;
+    }
+
+    if (totalAmount) {
+      document.getElementById('total-display').textContent = totalAmount.indexOf('ريال') > -1
+        ? totalAmount
+        : totalAmount + ' ريال';
+    }
+  </script>
+</body>
+</html>
